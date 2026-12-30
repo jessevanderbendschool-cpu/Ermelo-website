@@ -1,0 +1,105 @@
+
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evinas Grevas: Leven in Ermelo</title>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2ec;--ink:#16251d;--paneel:#fff;--groen:#046a38;--geel:#ffb81c;--rood:#be3a34;--bord:#14489c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a15;--ink:#e8efe9;--paneel:#1a2821;--groen:#3fb676;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a15;--ink:#e8efe9;--paneel:#1a2821;--groen:#3fb676;color-scheme:dark}
+*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",sans-serif}
+main,footer{max-width:760px;margin:auto;padding:24px 18px}
+.vlag{height:12px;background:linear-gradient(var(--geel) 33%,#046a38 33% 66%,var(--rood) 66%)}
+.plaats{background:var(--bord);color:#fff;border:6px solid #fff;outline:3px solid var(--bord);border-radius:14px;padding:18px;text-align:center;margin:20px 0 26px}
+h1{margin:0;font-size:clamp(3rem,15vw,7rem);font-weight:900;line-height:1.1}
+.plaats p{margin:0;font-weight:700}
+h2{margin:44px 0 12px;font-size:1.6rem}
+.speel{display:inline-block;background:var(--geel);color:#16251d;font-weight:900;font-size:1.3rem;padding:14px 34px;border-radius:8px;text-decoration:none}
+a:focus-visible{outline:3px solid var(--groen);outline-offset:3px}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.wijzer li{background:#fff;color:#16251d;border-left:12px solid var(--rood);padding:10px 30px 10px 14px;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 50%,calc(100% - 22px) 100%,0 100%)}
+.wijzer b{display:block;color:#a12f2a}
+.missies{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.missies li{background:var(--paneel);border-radius:8px;padding:10px 14px}
+kbd{background:var(--paneel);border:2px solid var(--groen);border-radius:6px;padding:0 8px;font:700 .95rem Overpass,sans-serif}
+video,.kaart,.fotos img{display:block;width:100%;height:auto;border-radius:10px}
+.kaart text{font:700 17px Overpass,sans-serif;text-anchor:middle}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+.discord{background:#5865f2;color:#fff}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.fotos img:first-child{grid-column:1/-1}
+footer{font-size:.9rem;opacity:.8}
+</style>
+</head>
+<body>
+<div class="vlag"></div>
+<main>
+<div class="plaats"><h1>Ermelo</h1><p>Evinas Grevas: Leven in Ermelo</p></div>
+<video src="trailer.webm" poster="dorp.jpg" controls autoplay muted loop playsinline aria-label="Trailer van de game"></video>
+
+<h2>Plattegrond</h2>
+<svg class="kaart" viewBox="0 0 640 816" role="img" aria-label="Plattegrond van Ermelo">
+<rect width="640" height="816" fill="#c9c2b6"/><rect y="640" width="640" height="120" fill="#f6e7a6"/><rect y="760" width="640" height="56" fill="#35bfe0"/><rect x="296" y="760" width="48" height="56" fill="#b7773f"/>
+<g rx="6">
+<rect x="8" y="24" width="112" height="104" rx="6" fill="#8f2b2b"/>
+<rect x="144" y="24" width="128" height="104" rx="6" fill="#8a4a35"/>
+<rect x="352" y="16" width="144" height="112" rx="6" fill="#3d4350"/>
+<rect x="16" y="208" width="112" height="160" rx="6" fill="#6b3f1d"/>
+<rect x="512" y="208" width="112" height="160" rx="6" fill="#1f5c38"/>
+<rect x="144" y="512" width="128" height="96" rx="6" fill="#8a4a35"/>
+<rect x="352" y="512" width="160" height="112" rx="6" fill="#2c4a6e"/>
+</g>
+<g fill="#fff">
+<text x="64" y="81">Chinees</text>
+<text x="208" y="72">Huis van</text><text x="208" y="91">Evinas</text>
+<text x="424" y="68">Fabriek en</text><text x="424" y="87">tabakswinkel</text>
+<text x="72" y="284">Bruine</text><text x="72" y="303">Kroeg</text>
+<text x="568" y="284">Coffee-</text><text x="568" y="303">shop</text>
+<text x="208" y="565">Dorpshuis</text>
+<text x="432" y="564">Vakgarage</text><text x="432" y="583">Verheul</text>
+</g>
+<circle cx="320" cy="320" r="26" fill="#fff" stroke="#35bfe0" stroke-width="8"/>
+<g fill="#16251d">
+<text x="320" y="372">Fontein</text><text x="320" y="701">Strand Horst</text><text x="456" y="701">Beachbar</text><text x="424" y="789">Steiger</text>
+</g>
+</svg>
+<p class="knoppen"><a class="speel" href="game.html">Speel de game</a> <a class="speel discord" href="https://discord.gg/QDj6Uvt2Cp" target="_blank" rel="noopener">Join onze Discord</a></p>
+
+<h2>In de game</h2>
+<div class="fotos"><img src="dorp.jpg" alt="Op de scooter door het dorp"><img src="fontein.jpg" alt="De fontein op het Dorpsplein"><img src="straat.jpg" alt="Scooter rijden over het plein"><img src="strand.jpg" alt="Strand Horst met parasols"><img src="steiger.jpg" alt="Op de steiger aan het water"></div>
+<p>Jij bent Evinas. Run je tabakszaak, verdien geld, koop een auto en ontdek het dorp. Speel alleen of samen met maximaal 15 spelers.</p>
+
+<h2>Maak je eigen avatar</h2>
+<p>Kies je haarstijl, baard, lichaamsbouw, kleding en de kleuren van je huid, haar, baard, shirt en broek. Je past het aan met de knop “Avatar Aanpassen” in het startscherm.</p>
+
+<h2>Samen smoken en chillen</h2>
+<p>Maak een multiplayerkamer met maximaal 15 spelers en deel de kamercode met je vrienden. Rol een joint aan de rolltafel, steek samen een peuk of joint op (in de game) en chill op Strand Horst.</p>
+
+<h2>Waar ga je heen?</h2>
+<ul class="wijzer">
+<li><b>Dorpsplein</b>Het midden van het dorp, met de fontein.</li>
+<li><b>Fabriek en tabakswinkel</b>Grevas Tobacco: koop machines en verkoop sloffen.</li>
+<li><b>Strand Horst</b>Chillen met surfer Samuel en Bob, plus de beachbar.</li>
+<li><b>Bruine Kroeg</b>Muziek, een drankje en een potje darts.</li>
+<li><b>Afhaalchinees De Gouden Draak</b>Ling Ling staat achter de counter.</li>
+<li><b>Vakgarage Verheul</b>Zoek een nette occasion uit.</li>
+<li><b>Thuis</b>Met de Poolse bovenburen, die je goed kunt horen.</li>
+</ul>
+
+<h2>Missies</h2>
+<p>Elke missie levert €25 bonus op.</p>
+<ul class="missies">
+<li>Koop een extra machine</li><li>Verkoop een slof op straat</li><li>Rol een joint aan de rolltafel</li><li>Steel en rijd op een scooter</li><li>Win met darts in de kroeg</li><li>Koop een auto bij de vakgarage</li><li>Chill op het strand</li><li>Haal eten bij Ling Ling</li>
+</ul>
+
+<h2>Handige toetsen</h2>
+<p><kbd>E</kbd> gebruiken of uitstappen &nbsp; <kbd>F</kbd> roken, drinken of eten &nbsp; <kbd>1</kbd> t/m <kbd>5</kbd> wissel van voorwerp &nbsp; <kbd>P</kbd> multiplayerkamer</p>
+<p>Speel op een computer met toetsenbord en muis.</p>
+</main>
+<footer>18+: de game bevat roken, alcohol en wiet. Het is fictie.</footer>
+</body>
+</html>
